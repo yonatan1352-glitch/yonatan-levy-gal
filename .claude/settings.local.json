@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/yonat/OneDrive/Desktop/�����/**)",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\\\\yonatan levy gal\" -Force | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\" -Force | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\\\\יונתן levy gal\\\\פוסט\" -Force | ForEach-Object { $_.Name }; Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\\\\yonatan levy gal\\\\פוסט\" -Force | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\\\\yonatan levy gal\\\\פוסט\\\\תיעוד דו''צ\" -Force | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\\\\yonatan levy gal\\\\SVG\" -Force | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\\\\yonatan levy gal\\\\פוסט\" -Force | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem \"c:\\\\Users\\\\yonat\\\\OneDrive\\\\Desktop\\\\בצלאל\\\\yonatan levy gal\" | Where-Object { $_.Extension -match '\\\\.\\(webm|mov|mp4|avi\\)' } | Select-Object Name)"
+    ]
+  }
+}
